@@ -63,7 +63,7 @@ reporting-hub-bop-shell:
   image:
     registry: ghcr.io
     repository: mojaloop/ml-deployment-toolkit/iam-document-authz/reporting-hub-bop-shell
-    tag: iam-document-authz.3
+    tag: iam-document-authz.4
   configFiles:
     config.json:
       # Header branding — TITLE uses Flux substitution so each
